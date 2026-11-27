@@ -23,7 +23,7 @@ const ProductCardH = (props) => {
                     source={{ uri: url }}
                 />
                 <View style={{ flexDirection: 'column', justifyContent:'flex-start', alignItems:'flex-start',width:300, paddingLeft:5 }}>
-                    <Text>
+                    <Text style={{ color: 'black' }}>
                         {product_name.length > 30 ? product_name.substring(0, 30 - 3) + '...' : product_name}
                     </Text>
                     <View style={{ flexDirection: 'row', justifyContent: 'space-evenly' }}>
@@ -48,7 +48,7 @@ const ProductCardH = (props) => {
                             <FontAwesome5Icon name="shopping-cart" size={20} color="white" />
                             <Text style={{ color: 'white', fontSize: 16, paddingLeft: 8 }}>Add</Text>
                         </EcqButton>
-                    ) : <Text style={{ marginTop: 20 }}>Currently Unavailable</Text>}
+                    ) : <Text style={{ marginTop: 20, color: 'black' }}>Currently Unavailable</Text>}
                 </View>
             </View>
         // </View>
@@ -91,6 +91,7 @@ const styles = StyleSheet.create({
         fontWeight: 'bold',
         fontSize: 14,
         textAlign: 'center',
+        color: 'black',
     },
     price: {
         fontSize: 14,

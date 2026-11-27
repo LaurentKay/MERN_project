@@ -11,6 +11,8 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Select, CheckIcon, NativeBaseProvider } from 'native-base';
 import AuthGlobal from '../../Context/store/AuthGlobal';
 import baseURL from '../../assets/common/baseUrl';
+import {COLORS, FONTS} from '../../Shared/Themes';
+
 import axios from 'axios';
 //import * as ImagePicker from 'expo-image-picker';
 import mime from 'mime';
@@ -96,59 +98,78 @@ const returnForm = (props) => {
     return (
         <NativeBaseProvider>
         <FormContainer title="Exchange/Return">
-            <Select
-                selectedValue={pickerStatus}
-                minWidth="200"
-                accessibilityLabel="Choose Type"
-                placeholder="Choose Type"
-                _selectedItem={{
-                    bg: 'teal.600',
-                    endIcon: <CheckIcon size="5" />,
-                }}
-                l
-                style={{ borderColor: 'orange', borderRadius: 20 }}
-                mt={1}
-                onValueChange={(itemValue) => setStatus(itemValue)}>
-                {oType.map((o, index) => (
-                    <Select.Item label={o} value={o} key={index} />
-                ))}
-            </Select>
-            <Select
-                selectedValue={pickerValue}
-                minWidth="200"
-                accessibilityLabel="Choose Order Number"
-                placeholder="Choose Order Number"
-                _selectedItem={{
-                    bg: 'teal.600',
-                    endIcon: <CheckIcon size="5" />,
-                }}
-                l
-                style={{ borderColor: 'orange', borderRadius: 20 }}
-                mt={1}
-                onValueChange={(itemValue) => setPickerValue(itemValue)}>
-                {recentOrders.map((o, index) => (
-                    <Select.Item label={o} value={o} key={index} />
-                ))}
-            </Select>
-            {/* <View style={styles.label}>
-                <Text style={{ textDecorationLine: "underline" }}>Reason</Text>
-            </View> */}
-            <Input
-                placeholder="Reason"
-                name="reason"
-                value={reason}
-                onChangeText={(text) => setReason(text)}
-            />
-
-            {error ? <Error message={error} /> : null}
-            <View style={styles.buttonContainer}>
-                <EcqButton
-                    large
-                    primary
-                    onPress={() => addReturn()}
-                >
-                    <Text style={styles.buttonText}>Confirm</Text>
-                </EcqButton>
+            <Text style={styles.title}>Edit User</Text>
+            <View style={{ width:'100%', paddingHorizontal:22  }}>
+                <View style={{ flexDirection:'column', marginBottom:6 }}>
+                    <Select
+                        selectedValue={pickerStatus}
+                        minWidth="200"
+                        accessibilityLabel="Choose Type"
+                        placeholder="Choose Type"
+                        _selectedItem={{
+                            bg: 'teal.600',
+                            endIcon: <CheckIcon size="5" />,
+                        }}
+                        l
+                        style={{ borderColor: 'orange', borderRadius: 20 }}
+                        mt={1}
+                        onValueChange={(itemValue) => setStatus(itemValue)}>
+                        {oType.map((o, index) => (
+                            <Select.Item label={o} value={o} key={index} />
+                        ))}
+                    </Select>
+                    <Select
+                        selectedValue={pickerValue}
+                        minWidth="200"
+                        accessibilityLabel="Choose Order Number"
+                        placeholder="Choose Order Number"
+                        _selectedItem={{
+                            bg: 'teal.600',
+                            endIcon: <CheckIcon size="5" />,
+                        }}
+                        l
+                        style={{ borderColor: 'orange', borderRadius: 20 }}
+                        mt={1}
+                        onValueChange={(itemValue) => setPickerValue(itemValue)}>
+                        {recentOrders.map((o, index) => (
+                            <Select.Item label={o} value={o} key={index} />
+                        ))}
+                    </Select>
+                    {/* <View style={styles.label}>
+                        <Text style={{ textDecorationLine: "underline" }}>Reason</Text>
+                    </View> */}
+                    <Text style={{ ...FONTS.h4, color:'black' }}>Email</Text>
+                    <View style={{ 
+                        height:44,
+                        width:'100%',
+                        borderColor:COLORS.secondaryGray,
+                        borderWidth:1,
+                        borderRadius:4,
+                        marginVertical:6,
+                        justifyContent:'center',
+                        paddingLeft:8,
+                    }}
+                    >
+                        <Input
+                         // placeholder="Reason"
+                             name="reason"
+                            value={reason}
+                            onChangeText={(text) => setReason(text)}
+                        />
+                    </View>
+                    <View style={styles.buttonContainer}>
+                        {error ? <Error message={error} /> : null}
+                    </View>
+                    <View style={styles.buttonContainer}>
+                        <EcqButton
+                            large
+                            primary
+                            onPress={() => addReturn()}
+                        >
+                            <Text style={styles.buttonText}>Confirm</Text>
+                        </EcqButton>
+                    </View>
+                </View>
             </View>
         </FormContainer>
         </NativeBaseProvider>

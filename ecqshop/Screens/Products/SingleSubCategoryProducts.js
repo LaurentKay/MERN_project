@@ -51,7 +51,7 @@ const Item = (props) => {
                     source={{ uri: url }}
                 />
                 <View style={{ flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', width: 200 }}>
-                    <Text>{item.product_name}</Text>
+                    <Text style={{ color: 'black' }}>{item.product_name}</Text>
                     <View style={{ flexDirection: 'row', justifyContent: 'space-evenly' }}>
                         <Text style={styles.price}>R{item.product_price}</Text>
                         {item.discounted_price > 0 ?
@@ -269,10 +269,10 @@ const SingleSubCategoryProducts = (props) => {
         <NativeBaseProvider>
             <View style={{ flex: 1 }}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', padding: 10, width: '100%' }}>
-                    <Text>{props.products.length} of Items</Text>
+                    <Text style={{ color: 'black' }}>{props.products.length} of Items</Text>
                     <View><FontAwesome5Icon name="th-list" size={25} onPress={() => changeLayout()} color="black" /></View>
-                    <View><Text onPress={() => setIsModal(true)}>SORT</Text></View>
-                    <View><Text onPress={() => setIsModal1(true)}>FILTER</Text></View>
+                    <View><Text style={{ color: 'black' }} onPress={() => setIsModal(true)}>SORT</Text></View>
+                    <View><Text style={{color: 'black'}} onPress={() => setIsModal1(true)}>FILTER</Text></View>
                 </View>
                 {layout === 'list' ?
                     <FlatList
@@ -329,7 +329,7 @@ const SingleSubCategoryProducts = (props) => {
             >
                 <View style={styles.modalHeader}>
                     <TouchableOpacity style={{ flexDirection: 'row', justifyContent: 'flex-start', alignItems: 'center' }} onPress={() => setIsModal(false)}>
-                        <Text>X</Text>
+                        <Text style={{ color: 'black' }}>X</Text>
                         <Text style={styles.title}>Sort</Text>
                     </TouchableOpacity>
                     <View style={styles.divider}></View>
@@ -362,7 +362,7 @@ const SingleSubCategoryProducts = (props) => {
             >
                 <View style={styles.modalHeader}>
                     <TouchableOpacity style={{ flexDirection: 'row', justifyContent: 'flex-start', alignItems: 'center' }} onPress={() => setIsModal1(false)}>
-                        <Text>X</Text>
+                        <Text style={{ color: 'black' }}>X</Text>
                         <Text style={styles.title}>Filter</Text>
                     </TouchableOpacity>
                     <View style={styles.divider}></View>
@@ -371,7 +371,7 @@ const SingleSubCategoryProducts = (props) => {
                     <TouchableOpacity onPress={() => setIsModalCat(true)}>
                         <View style={{ paddingHorizontal: 20, paddingBottom: 10, paddingTop: 20, flexDirection: 'row', justifyContent: 'space-between' }}>
                             <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
-                                <Text style={{ fontSize: 16, width: '80%' }}>Categories</Text>
+                                <Text style={{ fontSize: 16, width: '80%', color: 'black' }}>Categories</Text>
                                 <FontAwesome5Icon name="arrow-right" size={20} color={colors.grey0} />
                             </View>
                         </View>
@@ -380,7 +380,7 @@ const SingleSubCategoryProducts = (props) => {
                     <TouchableOpacity onPress={() => setIsModalBrand(true)}>
                         <View style={{ paddingHorizontal: 20, paddingBottom: 10, paddingTop: 20, flexDirection: 'row', justifyContent: 'space-between' }}>
                             <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
-                                <Text style={{ fontSize: 16, width: '80%' }}>Brands</Text>
+                                <Text style={{ fontSize: 16, width: '80%', color: 'black' }}>Brands</Text>
                                 <FontAwesome5Icon name="arrow-right" size={20} color={colors.grey0} />
                             </View>
                         </View>
@@ -412,7 +412,7 @@ const SingleSubCategoryProducts = (props) => {
                     <TouchableOpacity>
                         <View style={{ paddingHorizontal: 20, paddingBottom: 10, paddingTop: 20, flexDirection: 'row', justifyContent: 'space-between' }}>
                             <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
-                                <Text style={{ fontSize: 16, width: '80%' }}>Rating</Text>
+                                <Text style={{ fontSize: 16, width: '80%', color: 'black' }}>Rating</Text>
                                 <FontAwesome5Icon name="arrow-right" size={20} color={colors.grey0} />
                             </View>
                         </View>
@@ -447,7 +447,7 @@ const SingleSubCategoryProducts = (props) => {
                 <ScrollView>
                     <View style={styles.modalHeader}>
                         <TouchableOpacity style={{ flexDirection: 'row', justifyContent: 'flex-start', alignItems: 'center' }} onPress={() => setIsModalCat(false)}>
-                            <Text>X</Text>
+                            <Text style={{ color: 'black' }}>X</Text>
                             <Text style={styles.title}>Categories</Text>
                         </TouchableOpacity>
                         <View style={styles.divider}></View>
@@ -482,7 +482,7 @@ const SingleSubCategoryProducts = (props) => {
                 <ScrollView>
                     <View style={styles.modalHeader}>
                         <TouchableOpacity style={{ flexDirection: 'row', justifyContent: 'flex-start', alignItems: 'center' }} onPress={() => setIsModalBrand(false)}>
-                            <Text>X</Text>
+                            <Text style={{ color: 'black' }}>X</Text>
                             <Text style={styles.title}>Brands</Text>
                         </TouchableOpacity>
                         <View style={styles.divider}></View>

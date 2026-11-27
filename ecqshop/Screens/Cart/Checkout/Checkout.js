@@ -121,68 +121,161 @@ const Checkout = (props) =>{
                 extraHeight={200}
                 enableOnAndroid={true}
             >
-                <FormContainer title={'Shipping Address'}>
-                    <Input 
-                        placeholder={"Phone"}
-                        name={"phone"}
-                        value={phone}
-                        keyboardType={"numeric"}
-                        onChangeText={(text) =>setPhone(text)}
-                    />
-                    <Input 
-                        placeholder={"Shipping Address 1"}
-                        name={"ShippingAddress1"}
-                        value={address}
-                        onChangeText={(text) =>setAddress(text)}
-                    />
-                    <Input 
-                        placeholder={"Shipping Address 2"}
-                        name={"ShippingAddress2"}
-                        value={address2}
-                        onChangeText={(text) =>setAddress2(text)}
-                    />
-                    <Input 
-                        placeholder={"City"}
-                        name={"City"}
-                        value={city}
-                        onChangeText={(text) =>setCity(text)}
-                    />
-                    <Input 
-                        placeholder={"Zip Code"}
-                        name={"zip"}
-                        value={zip}
-                        keyboardType={"numeric"}
-                        onChangeText={(text) =>setZip(text)}
-                    />
-                    <Select
-                        selectedValue={country}
-                        minWidth="200"
-                        accessibilityLabel="Choose Country"
-                        placeholder="Choose Province"
-                        _selectedItem={{
-                            bg:'teal.600',
-                            endIcon:<CheckIcon size="5" />,
-                        }}
-                        l
-                        style={{borderColor:'orange', borderRadius:20}}
-                        mt={1}
-                        onValueChange={(itemValue) => setCountry(itemValue)}>
-                            {countries.map((c,index) => (
-                                <Select.Item label={c.name} value={c.code} key={index} />
-                            ))}
-                    </Select>
-                    {/* <Picker
-                        selectedValue={country}
-                        onValueChange={(itemValue) => setCountry(itemValue)}
-                        iosIcon={<Icon name="arrow-down" color={"#007aff"} />}
-                        style={{width: undefined}}
-                        placeholder="Select your country"
-                    >
-                        {countries.map((c,index) =>(
-                        <Picker.Item label={c.name} value={c.code} key={index} />))}
-                    </Picker> */}
-                    <View style={{width:'80%', alignItems:'center', marginTop:10}} >
-                        <Button title="Confirm" onPress={() => checkOut()} />
+                <FormContainer title="">
+                    <Text style={styles.title}>Shipping Address</Text>
+                    <View style={{ width:'100%', paddingHorizontal:22  }}>
+                        <View style={{ flexDirection:'column', marginBottom:6 }}>
+                            <Text style={{ ...FONTS.h4, color:'black' }}>Phone</Text>
+                            <View style={{ 
+                            height:44,
+                            width:'100%',
+                            borderColor:COLORS.secondaryGray,
+                            borderWidth:1,
+                            borderRadius:4,
+                            marginVertical:6,
+                            justifyContent:'center',
+                            paddingLeft:8,
+                            }}
+                            >
+                                <Input 
+                                    // placeholder={"Phone"}
+                                    name={"phone"}
+                                    value={phone}
+                                    keyboardType={"numeric"}
+                                    onChangeText={(text) =>setPhone(text)}
+                                />
+                            </View>
+                        </View>
+                        <View style={{ flexDirection:'column', marginBottom:6 }}>
+                            <Text style={{ ...FONTS.h4, color:'black' }}>ShippingAddress 1</Text>
+                            <View style={{ 
+                            height:44,
+                            width:'100%',
+                            borderColor:COLORS.secondaryGray,
+                            borderWidth:1,
+                            borderRadius:4,
+                            marginVertical:6,
+                            justifyContent:'center',
+                            paddingLeft:8,
+                            }}
+                            >
+                            <Input 
+                                // placeholder={"Shipping Address 1"}
+                                name={"ShippingAddress1"}
+                                value={address}
+                                onChangeText={(text) =>setAddress(text)}
+                            />
+                            </View>
+                        </View>
+                        <View style={{ flexDirection:'column', marginBottom:6 }}>
+                            <Text style={{ ...FONTS.h4, color:'black' }}>ShippingAddress 2</Text>
+                            <View style={{ 
+                            height:44,
+                            width:'100%',
+                            borderColor:COLORS.secondaryGray,
+                            borderWidth:1,
+                            borderRadius:4,
+                            marginVertical:6,
+                            justifyContent:'center',
+                            paddingLeft:8,
+                            }}
+                            >
+                                <Input 
+                                    // placeholder={"Shipping Address 2"}
+                                    name={"ShippingAddress2"}
+                                    value={address2}
+                                    onChangeText={(text) =>setAddress2(text)}
+                                />
+                            </View>
+                        </View>
+                        <View style={{ flexDirection:'column', marginBottom:6 }}>
+                            <Text style={{ ...FONTS.h4, color:'black' }}>City</Text>
+                            <View style={{ 
+                            height:44,
+                            width:'100%',
+                            borderColor:COLORS.secondaryGray,
+                            borderWidth:1,
+                            borderRadius:4,
+                            marginVertical:6,
+                            justifyContent:'center',
+                            paddingLeft:8,
+                            }}
+                            >
+                                <Input 
+                                    // placeholder={"City"}
+                                    name={"City"}
+                                    value={city}
+                                    onChangeText={(text) =>setCity(text)}
+                                />
+                            </View>
+                        </View>
+                        <View style={{ flexDirection:'column', marginBottom:6 }}>
+                            <Text style={{ ...FONTS.h4, color:'black' }}>City</Text>
+                            <View style={{ 
+                            height:44,
+                            width:'100%',
+                            borderColor:COLORS.secondaryGray,
+                            borderWidth:1,
+                            borderRadius:4,
+                            marginVertical:6,
+                            justifyContent:'center',
+                            paddingLeft:8,
+                            }}
+                            >
+                                <Input 
+                                    // placeholder={"Zip Code"}
+                                    name={"zip"}
+                                    value={zip}
+                                    keyboardType={"numeric"}
+                                    onChangeText={(text) =>setZip(text)}
+                                />
+                            </View>
+                        </View>
+                        <View style={{ flexDirection:'column', marginBottom:6 }}>
+                            <Text style={{ ...FONTS.h4, color:'black' }}>Country</Text>
+                            <View style={{ 
+                            height:44,
+                            width:'100%',
+                            borderColor:COLORS.secondaryGray,
+                            borderWidth:1,
+                            borderRadius:4,
+                            marginVertical:6,
+                            justifyContent:'center',
+                            paddingLeft:8,
+                            }}
+                            >
+                                <Select
+                                    selectedValue={country}
+                                    minWidth="200"
+                                    accessibilityLabel="Choose Country"
+                                    placeholder="Choose Province"
+                                    _selectedItem={{
+                                        bg:'teal.600',
+                                        endIcon:<CheckIcon size="5" />,
+                                    }}
+                                    l
+                                    style={{borderColor:'orange', borderRadius:20}}
+                                    mt={1}
+                                    onValueChange={(itemValue) => setCountry(itemValue)}>
+                                        {countries.map((c,index) => (
+                                            <Select.Item label={c.name} value={c.code} key={index} />
+                                        ))}
+                                </Select>
+                            </View>
+                        </View>
+                        {/* <Picker
+                            selectedValue={country}
+                            onValueChange={(itemValue) => setCountry(itemValue)}
+                            iosIcon={<Icon name="arrow-down" color={"#007aff"} />}
+                            style={{width: undefined}}
+                            placeholder="Select your country"
+                        >
+                            {countries.map((c,index) =>(
+                            <Picker.Item label={c.name} value={c.code} key={index} />))}
+                        </Picker> */}
+                        <View style={{width:'80%', alignItems:'center', marginTop:10}} >
+                            <Button title="Confirm" onPress={() => checkOut()} />
+                        </View>
                     </View>
                 </FormContainer>
             </KeyboardAwareScrollView>

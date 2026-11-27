@@ -292,10 +292,10 @@ const SearchScreen = (props) =>{
                 />
             </View>
             <View style={{flexDirection:'row', alignItems:'center',justifyContent:'space-between',padding:10, width:'100%'}}>
-                <Text>{props.products.length} of Items</Text>
+                <Text style={{ color:'black' }}>{props.products.length} of Items</Text>
                 <View><FontAwesome5Icon name="th-list" size={25} onPress={() =>changeLayout()} color="black" /></View>
-                <View><Text onPress={() => setIsModal(true)}>SORT</Text></View>
-                <View><Text onPress={() => setIsModal1(true)}>FILTER</Text></View>
+                <View><Text style={{ color:'black' }} onPress={() => setIsModal(true)}>SORT</Text></View>
+                <View><Text style={{ color:'black' }} onPress={() => setIsModal1(true)}>FILTER</Text></View>
             </View>
             {layout === 'list' ?
             <FlatList
@@ -341,7 +341,7 @@ const SearchScreen = (props) =>{
         >
             <View style={styles.modalHeader}>
                 <TouchableOpacity style={{flexDirection:'row', justifyContent:'flex-start', alignItems:'center'}}  onPress={() => setIsModal(false)}>
-                    <Text>X</Text>
+                    <Text style={{ color:'black' }}>X</Text>
                     <Text style={styles.title}>Sort</Text>
                 </TouchableOpacity>
                 <View style={styles.divider}></View>
@@ -374,7 +374,7 @@ const SearchScreen = (props) =>{
         >
             <View style={styles.modalHeader}>
                 <TouchableOpacity style={{flexDirection:'row', justifyContent:'flex-start', alignItems:'center'}}  onPress={() => setIsModal1(false)}>
-                    <Text>X</Text>
+                    <Text style={{ color:'black' }}>X</Text>
                     <Text style={styles.title}>Filter</Text>
                 </TouchableOpacity>
                 <View style={styles.divider}></View>
@@ -383,7 +383,7 @@ const SearchScreen = (props) =>{
                 <TouchableOpacity onPress={() => setIsModalCat(true)}>
                     <View style={{paddingHorizontal:20, paddingBottom:10, paddingTop:20, flexDirection:'row', justifyContent:'space-between'}}>
                         <View style={{flexDirection:'row', justifyContent:'space-between', alignItems:'center',width:'100%'}}>
-                            <Text style={{fontSize:16,width:'80%'}}>Categories</Text>
+                            <Text style={{fontSize:16,width:'80%', color:'black'}}>Categories</Text>
                             <FontAwesome5Icon name="arrow-right" size={20} color={colors.grey0} />
                         </View>
                     </View>
@@ -392,7 +392,7 @@ const SearchScreen = (props) =>{
                 <TouchableOpacity onPress={() => setIsModalBrand(true)}>
                     <View style={{paddingHorizontal:20, paddingBottom:10, paddingTop:20, flexDirection:'row', justifyContent:'space-between'}}>
                         <View style={{flexDirection:'row', justifyContent:'space-between', alignItems:'center',width:'100%'}}>
-                            <Text style={{fontSize:16,width:'80%'}}>Brands</Text>
+                            <Text style={{fontSize:16,width:'80%', color:'black'}}>Brands</Text>
                             <FontAwesome5Icon name="arrow-right" size={20} color={colors.grey0} />
                         </View>
                     </View>
@@ -402,8 +402,8 @@ const SearchScreen = (props) =>{
                     <View style={{paddingHorizontal:20, paddingBottom:10, paddingTop:20, flexDirection:'row', justifyContent:'space-between'}}>
                         <View style={{flexDirection:'column', justifyContent:'space-between', alignItems:'center',width:'100%'}}>
                         <View style={styles.horizontalContainer}>
-                            <Text style={styles.valueText}>R {low}</Text>
-                            <Text style={styles.valueText}>R {high}</Text>
+                            <Text style={{ color:'black' }}>R {low}</Text>
+                            <Text style={{ color:'black' }}>R {high}</Text>
                         </View>
                         <Slider
                             style={{width:'100%'}}
@@ -424,7 +424,7 @@ const SearchScreen = (props) =>{
                 <TouchableOpacity>
                     <View style={{paddingHorizontal:20, paddingBottom:10, paddingTop:20, flexDirection:'row', justifyContent:'space-between'}}>
                         <View style={{flexDirection:'row', justifyContent:'space-between', alignItems:'center',width:'100%'}}>
-                            <Text style={{fontSize:16,width:'80%'}}>Rating</Text>
+                            <Text style={{fontSize:16,width:'80%', color:'black'}}>Rating</Text>
                             <FontAwesome5Icon name="arrow-right" size={20} color={colors.grey0} />
                         </View>
                     </View>
@@ -459,7 +459,7 @@ const SearchScreen = (props) =>{
             <ScrollView>
             <View style={styles.modalHeader}>
                 <TouchableOpacity style={{flexDirection:'row', justifyContent:'flex-start', alignItems:'center'}}  onPress={() => setIsModalCat(false)}>
-                    <Text>X</Text>
+                    <Text style={{ color:'black' }}>X</Text>
                     <Text style={styles.title}>Categories</Text>
                 </TouchableOpacity>
                 <View style={styles.divider}></View>
@@ -494,7 +494,7 @@ const SearchScreen = (props) =>{
             <ScrollView>
             <View style={styles.modalHeader}>
                 <TouchableOpacity style={{flexDirection:'row', justifyContent:'flex-start', alignItems:'center'}}  onPress={() => setIsModalBrand(false)}>
-                    <Text>X</Text>
+                    <Text style={{ color:'black' }}>X</Text>
                     <Text style={styles.title}>Brands</Text>
                 </TouchableOpacity>
                 <View style={styles.divider}></View>

@@ -1,5 +1,6 @@
 import React from 'react'
 import { TextInput, StyleSheet } from 'react-native';
+import { FONTS } from '../Themes';
 
 const Input = (props) =>{
     //console.log('Props===> ', props);
@@ -21,14 +22,15 @@ const Input = (props) =>{
 
 const styles = StyleSheet.create({
     input:{
-        width:'80%',
-        height:60,
-        backgroundColor:'white',
-        margin:10,
-        borderRadius:20,
-        padding:10,
-        borderWidth:2,
-        borderColor:'orange',
+        ...FONTS.h4,
+        //  width:'100%',
+        // height:60,
+        // backgroundColor:'white',
+        // margin:10,
+        // borderRadius:20,
+        // padding:10,
+        // borderWidth:2,
+        // borderColor:'orange',
     },
 }) ;
 export default Input;

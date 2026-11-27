@@ -67,14 +67,14 @@ const UserProfile = (props) =>{
         <NativeBaseProvider>
         <View style={styles.container}>
             <ScrollView contentContainerStyle={styles.subContainer}>
-                <Text style={{fontSize:30}}>
+                <Text style={{fontSize:30, color:'black'}}>
                     {userProfile ? userProfile.account_firstname : ""}
                 </Text>
                 <View style={{marginTop: 20}}>
-                    <Text style={{margin: 10}}>
+                    <Text style={{margin: 10, color:'black'}}>
                         Email: {userProfile ? userProfile.account_email : ""}
                     </Text>
-                    <Text style={{margin: 10}}>
+                    <Text style={{margin: 10, color:'black'}}>
                         Phone: {userProfile ? userProfile.account_addr_phone : ""}
                     </Text>
                 </View>
@@ -85,7 +85,7 @@ const UserProfile = (props) =>{
                     ]} />
                 </View>
                 <View style={styles.order}>
-                    <Text style={{fontSize:20}}>My Orders</Text>
+                    <Text style={{fontSize:20, color:'black'}}>My Orders</Text>
                     <View>
                         {orders ? (
                             orders.map((x,index) =>{
@@ -95,7 +95,7 @@ const UserProfile = (props) =>{
                             })
                         ):(
                             <View style={styles.order}>
-                                <Text>You have no Orders</Text>
+                                <Text style={{ color:'black' }}>You have no Orders</Text>
                             </View>
                         )}
                     </View>

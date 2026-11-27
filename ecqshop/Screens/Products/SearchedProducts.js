@@ -19,7 +19,7 @@ const SearchedProduct = (props) =>{
                 />
             ) : (
                 <View style={styles.center}>
-                    <Text>
+                    <Text style={{ color: 'black' }}>
                         No products match the selected criteria
                     </Text>
                 </View>

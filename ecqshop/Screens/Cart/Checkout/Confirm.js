@@ -156,18 +156,18 @@ const Confirm = (props) =>{
         <NativeBaseProvider>
         <ScrollView style={{flex:1,padding:4}}>
             <View style={styles.titleContainer}>
-                <Text style={{fontSize:20, fontWeight:'bold'}}>Confirm Order</Text>
+                <Text style={{fontSize:20, fontWeight:'bold',color: 'black'}}>Confirm Order</Text>
             </View>
             {finalOrder ? 
                 <>
              <View style={{borderWidth:1, borderColor:'orange',  width: width /1.05}}>
                  <Text style={styles.title}>Shipping To:</Text>
                  <View style={{padding:8}}>
-                     <Text>Address: {finalOrder.order.user.account_addr_street}</Text>
-                     <Text>Address 2: {finalOrder.order.user.accoun_addr_street_ext}</Text>
-                     <Text>City: {finalOrder.order.user.account_addr_city}</Text>
-                     <Text>Province: {finalOrder.order.user.account_addr_state}</Text>
-                     <Text>Zip Code: {finalOrder.order.user.account_addr_postal}</Text>
+                     <Text style={{ color: 'black' }}>Address: {finalOrder.order.user.account_addr_street}</Text>
+                     <Text style={{ color: 'black' }}>Address 2: {finalOrder.order.user.accoun_addr_street_ext}</Text>
+                     <Text style={{ color: 'black' }}>City: {finalOrder.order.user.account_addr_city}</Text>
+                     <Text style={{ color: 'black' }}>Province: {finalOrder.order.user.account_addr_state}</Text>
+                     <Text style={{ color: 'black' }}>Zip Code: {finalOrder.order.user.account_addr_postal}</Text>
                  </View>
                  <Text style={styles.title}>Items:</Text>
                  <FlatList
@@ -179,16 +179,16 @@ const Confirm = (props) =>{
              <View style={{borderWidth:1, borderColor:'orange', width: width /1.05,marginTop:5}}>
                  <Text style={styles.title}>Summary:</Text>
                  <View style={{flexDirection:'row',padding:8}}>
-                     <Text>Delivery Cost: </Text>
-                     <Text>R {finalOrder.order.delAmount}</Text>
+                     <Text style={{ color: 'black' }}>Delivery Cost: </Text>
+                     <Text style={{ color: 'black' }}>R {finalOrder.order.delAmount}</Text>
+                 </View>
+                 <View style={{flexDirection:'row',padding:8, color: 'black'}}>
+                     <Text style={{ color: 'black' }}>Price: </Text>
+                     <Text style={{ color: 'black' }}>R {finalOrder.order.totalPrice.toFixed(2)}</Text>
                  </View>
                  <View style={{flexDirection:'row',padding:8}}>
-                     <Text>Price: </Text>
-                     <Text>R {finalOrder.order.totalPrice.toFixed(2)}</Text>
-                 </View>
-                 <View style={{flexDirection:'row',padding:8}}>
-                     <Text style={{fontSize:20,fontWeight:'bold'}}>Total Price: </Text>
-                     <Text style={{fontSize:20,fontWeight:'bold'}}>R {(finalOrder.order.totalPrice + finalOrder.order.delAmount).toFixed(2)}</Text>
+                     <Text style={{fontSize:20,fontWeight:'bold', color: 'black'}}>Total Price: </Text>
+                     <Text style={{fontSize:20,fontWeight:'bold', color: 'black'}}>R {(finalOrder.order.totalPrice + finalOrder.order.delAmount).toFixed(2)}</Text>
                  </View>
              </View>
              <View style={{alignItems:'center', margin:20}}>
@@ -261,6 +261,7 @@ const styles=StyleSheet.create({
         margin: 8,
         fontSize:16,
         fontWeight:'bold',
+        color: 'black'
     },
     listItem:{
         alignItems:'center',

@@ -175,7 +175,7 @@ const productForm = (props) =>{
                 </TouchableOpacity>
             </View>
             <View style={styles.label}>
-                <Text style={{textDecorationLine: "underline"}}>Brand</Text>
+                <Text style={{textDecorationLine: "underline", color: 'black'}}>Brand</Text>
             </View>
             <Input
                 placeholder="Brand"
@@ -184,7 +184,7 @@ const productForm = (props) =>{
                 onChangeText={(text) =>setBrand(text)}
             />
             <View style={styles.label}>
-                <Text style={{textDecorationLine: "underline"}}>Name</Text>
+                <Text style={{textDecorationLine: "underline", color: 'black'}}>Name</Text>
             </View>
             <Input
                 placeholder="Name"
@@ -193,7 +193,7 @@ const productForm = (props) =>{
                 onChangeText={(text) =>setName(text)}
             />
             <View style={styles.label}>
-                <Text style={{textDecorationLine: "underline"}}>Price</Text>
+                <Text style={{textDecorationLine: "underline", color: 'black'}}>Price</Text>
             </View>
             <Input
                 placeholder="Price"
@@ -203,7 +203,7 @@ const productForm = (props) =>{
                 onChangeText={(text) =>setPrice(text)}
             />
             <View style={styles.label}>
-                <Text style={{textDecorationLine: "underline"}}>Count In Stock</Text>
+                <Text style={{textDecorationLine: "underline", color: 'black'}}>Count In Stock</Text>
             </View>
             <Input
                 placeholder="Stock"
@@ -213,7 +213,7 @@ const productForm = (props) =>{
                 onChangeText={(text) =>setCountInStock(text)}
             />
             <View style={styles.label}>
-                <Text style={{textDecorationLine: "underline"}}>Description</Text>
+                <Text style={{textDecorationLine: "underline", color: 'black'}}>Description</Text>
             </View>
             <Input
                 placeholder="Description"

@@ -209,8 +209,8 @@ const Cart = (props) => {
           </Box>
         ) : (
           <Box style={styles.emptyContainer}>
-            <Text>Looks like your cart is empty</Text>
-            <Text>Add products to you cart to get started</Text>
+            <Text style={{ color: 'black' }}>Looks like your cart is empty</Text>
+            <Text style={{ color: 'black' }}>Add products to you cart to get started</Text>
           </Box>
         )}
         <Modal
@@ -230,7 +230,7 @@ const Cart = (props) => {
                 style={[styles.button, styles.buttonClose]}
                 onPress={() => setModalVisible(!modalVisible)}
               >
-                <Text style={styles.textStyle}>Close</Text>
+                <Text style={{ color: 'black' }}>Close</Text>
               </Pressable>
             </View>
           </View>

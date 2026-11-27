@@ -167,7 +167,7 @@ const Payment = (props) =>{
                 />
             </Radio.Group>
             </Box>
-            <Heading style={{padding:8}}>Choose your Delivery Options</Heading>
+            <Heading style={{padding:8, color: 'black'}}>Choose your Delivery Options</Heading>
             <Box>
             <Radio.Group
                     name="myDelGroup"

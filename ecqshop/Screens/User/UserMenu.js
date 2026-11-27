@@ -31,7 +31,7 @@ const UserMenu = (props) =>{
                     <View style={{paddingHorizontal:8, paddingBottom:10, paddingTop:20, flexDirection:'row', justifyContent:'space-between'}}>
                         <View style={{flexDirection:'row', justifyContent:'space-between', alignItems:'center',width:'80%'}}>
                             <Icon name="shopping-bag" size={25} color='grey' />
-                            <Text style={{fontSize:16,width:'80%'}}>Orders</Text>
+                            <Text style={{fontSize:16,width:'80%', color:'black'}}>Orders</Text>
                         </View>
                     </View>
                     <View style={{height:1, backgroundColor:colors.grey0,marginLeft:5,marginRight:5}} />
@@ -40,7 +40,7 @@ const UserMenu = (props) =>{
                     <View style={{paddingHorizontal:8, paddingBottom:10, paddingTop:20, flexDirection:'row', justifyContent:'space-between'}}>
                         <View style={{flexDirection:'row', justifyContent:'space-between', alignItems:'center',width:'80%'}}>
                             <Icon name="reply" size={25} color='grey' />
-                            <Text style={{fontSize:16,width:'80%'}}>Returns</Text>
+                            <Text style={{fontSize:16,width:'80%', color:'black'}}>Returns</Text>
                         </View>
                     </View>
                     <View style={{height:1, backgroundColor:colors.grey0,marginLeft:5,marginRight:5}} />
@@ -50,7 +50,7 @@ const UserMenu = (props) =>{
                         <View style={{flexDirection:'row', justifyContent:'space-between', alignItems:'center',width:'80%'}}>
                             {/* <Image style={{width:30,height:30}} resizeMode="contain" source={require('../../assets/icons8-book-64.png')} /> */}
                             <Icon name="user" size={25} color='grey' />
-                            <Text style={{fontSize:16,width:'80%'}}>Personal Details</Text>
+                            <Text style={{fontSize:16,width:'80%', color:'black'}}>Personal Details</Text>
                         </View>
                     </View>
                     <View style={{height:1, backgroundColor:colors.grey0,marginLeft:5,marginRight:5}} />

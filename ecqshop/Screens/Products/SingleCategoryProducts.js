@@ -52,19 +52,19 @@ const SingleCategoryProducts = (props) =>{
                 />
             </View>
             <View style={{paddingHorizontal:20, paddingBottom:10,paddingTop:10,backgroundColor:'white'}}>
-                <Text style={{fontSize:18,fontWeight:'bold'}}>More Categories</Text>
+                <Text style={{fontSize:18,fontWeight:'bold',color: 'black'}}>More Categories</Text>
             </View>
             </>
            :
            <View style={{paddingHorizontal:20, paddingBottom:10, paddingTop:10}}>
-               <Text style={{fontSize:18}}>No product in this category</Text>
+               <Text style={{fontSize:18, color: 'black'}}>No product in this category</Text>
            </View>
            }
             <View>
                 {subCat.map(sb =>(
                     <TouchableOpacity key={sb.cat_id} onPress={() => handleCat(Encrypt(`catId=${sb.cat_id}`, "rks8kc1cu0k14e6lbbvjk5sap7"), sb.cat_description)}>
                         <View style={{paddingHorizontal:20, paddingBottom:10, paddingTop:10}}>
-                            <Text style={{fontSize:16}}>{sb.cat_description}</Text>
+                            <Text style={{fontSize:16, color: 'black'}}>{sb.cat_description}</Text>
                         </View>
                         <View style={{height:1, backgroundColor:colors.grey0, marginLeft:5, marginRight:5}} />
                     </TouchableOpacity>

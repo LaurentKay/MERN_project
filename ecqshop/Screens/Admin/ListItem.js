@@ -78,6 +78,7 @@ const styles = StyleSheet.create({
     },
     item:{
         flexWrap:'nowrap',
+        color: 'black',
         margin: 3,
         width: width / 6,
     },

@@ -19,16 +19,16 @@ const ListHeader = () =>{
            style={styles.listHeader} >
             <View style={styles.headerItem}></View>
             <View style={styles.headerItem}>
-                <Text style={{fontWeight:'600'}}>Brand</Text>
+                <Text style={{fontWeight:'600', color: 'black'}}>Brand</Text>
             </View>
             <View style={styles.headerItem}>
-                <Text style={{fontWeight:'600'}}>Name</Text>
+                <Text style={{fontWeight:'600', color: 'black'}}>Name</Text>
             </View>
             <View style={styles.headerItem}>
-                <Text style={{fontWeight:'600'}}>Category</Text>
+                <Text style={{fontWeight:'600', color: 'black'}}>Category</Text>
             </View>
             <View style={styles.headerItem}>
-                <Text style={{fontWeight:'600'}}>Price</Text>
+                <Text style={{fontWeight:'600', color: 'black'}}>Price</Text>
             </View>
         </View>
     )

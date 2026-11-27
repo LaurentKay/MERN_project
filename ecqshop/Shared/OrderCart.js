@@ -100,16 +100,16 @@ const OrderCart = (props) =>{
     return(
         <View style={[{backgroundColor: cardColor}, styles.container]}>
             <View style={styles.title}>
-                <Text>Order Number: #{props.order_number}</Text>
+                <Text style={{ color:'black' }}>Order Number: #{props.order_number}</Text>
             </View>
             <View style={{margin:10}}>
-                <Text>Status: {statusChange} { orderStatus}</Text>
-                <Text>Address: {props.account_addr_street} {props.account_addr_street_ext}</Text>
-                <Text>City: {props.account_addr_city}</Text>
-                <Text>Country: {props.account_addr_country}</Text>
-                <Text>Date Ordered: {props.created_dt.split("T")[0]}</Text>
+                <Text style={{ color:'black' }}>Status: {statusChange} { orderStatus}</Text>
+                <Text style={{ color:'black' }}>Address: {props.account_addr_street} {props.account_addr_street_ext}</Text>
+                <Text style={{ color:'black' }}>City: {props.account_addr_city}</Text>
+                <Text style={{ color:'black' }}>Country: {props.account_addr_country}</Text>
+                <Text style={{ color:'black' }}>Date Ordered: {props.created_dt.split("T")[0]}</Text>
                 <View style={styles.priceContainer}>
-                    <Text>Price: </Text>
+                    <Text style={{ color:'black' }}>Price: </Text>
                     <Text style={styles.price}>R {props.order_total_price}</Text>
                 </View>
                 {props.editMode ? (

@@ -90,7 +90,7 @@ const Categories = (props) =>{
             </View>
             <View style={styles.bottomBar}>
                 <View>
-                    <Text>Add Category</Text>
+                    <Text style={{ color: 'black' }}>Add Category</Text>
                 </View>
                 <View style={{width: width /2}}>
                     <TextInput

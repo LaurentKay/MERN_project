@@ -70,7 +70,7 @@ const SingleProduct = (props) =>{
                  </View>
                  <View style={styles.availabilityContainer}>
                      <View style={styles.availability}>
-                         <Text style={{marginRight:10}}>
+                         <Text style={{marginRight:10, color: 'black'}}>
                             Availability: { availabilityText}
                          </Text>
                          {availability}
@@ -79,7 +79,7 @@ const SingleProduct = (props) =>{
                  </View>
                  {simProd.length > 0 ?
                  <View>
-                     <Text style={{fontSize:18, fontWeight:'900',marginBottom:8, marginLeft:5}}>Similar Products:</Text>
+                     <Text style={{fontSize:18, fontWeight:'900',marginBottom:8, marginLeft:5, color: 'black'}}>Similar Products:</Text>
                      <CustomeCarousel data={simProd} navigation={props.navigation} />
                      {/*simProd.map((p, index) =>(
                          <View key={index}>
